@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming WEB dengan HTML</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #f0f0f0;
+        }
+
+        .header-image {
+            width: 100%;
+            height: 135px;
+            overflow: hidden;
+        }
+
+        .header-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .container {
+            display: flex;
+            min-height: calc(100vh - 135px);
+        }
+
+        .sidebar {
+            width: 140px;
+            background-color: white;
+            border-right: 1px solid #ccc;
+            padding: 15px;
+        }
+
+        .sidebar h3 {
+            color: #0000CD;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+        }
+
+        .sidebar li {
+            margin-bottom: 8px;
+        }
+
+        .sidebar li::before {
+            content: "■ ";
+            color: #8B0000;
+        }
+
+        .sidebar a {
+            color: #0000CD;
+            text-decoration: underline;
+            font-size: 14px;
+        }
+
+        .sidebar a:hover {
+            color: #FF0000;
+        }
+
+        .content {
+            flex: 1;
+            background-color: white;
+            padding: 20px 30px;
+            border-left: 3px solid #0000CD;
+        }
+
+        .content h1 {
+            color: #0000CD;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .content h2 {
+            color: #8B4513;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .divider {
+            border: none;
+            border-top: 3px solid #0000CD;
+            margin: 15px 0 25px 0;
+        }
+
+        .welcome {
+            color: #FF1493;
+            font-size: 26px;
+            margin-bottom: 25px;
+        }
+
+        .content p {
+            color: #000;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: white;
+            border-top: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .footer p {
+            font-size: 13px;
+            color: #333;
+            margin-bottom: 3px;
+        }
+
+        .footer .copyright {
+            color: #FF0000;
+        }
+
+        .footer .university {
+            color: #0000CD;
+        }
+    </style>
+</head>
+<body>
+<div class="header-image">
+    <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=1200&h=135&fit=crop" alt="Winter landscape header">
+</div>
+
+<div class="container">
+    <div class="sidebar">
+        <h3>Menu</h3>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#profil">Profil</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+        <h1>Programming WEB dengan HTML</h1>
+        <h2>Teknologi Informatika</h2>
+        <hr class="divider">
+
+        <p class="welcome">Selamat datang pada halaman website kami....</p>
+
+        <p>Terimakasih anda telah bergabung dan berkunjung pada situs kami, kami berharap anda memperoleh informasi yang anda inginkan dan anda cari.</p>
+
+        <p>Situs ini berisi informasi sekitar materi yang berhubungan dengan programming web, diantaranya : HTML, CSS, PHP, MySql dan materi atau artikel lain sekitar</p>
+    </div>
+</div>
+
+<div class="footer">
+    <p class="copyright">Copy Right © Endar Nirmala</p>
+    <p class="university">Universitas Pamulang, Tangerang, Jawa Barat</p>
+</div>
+</body>
+</html>
